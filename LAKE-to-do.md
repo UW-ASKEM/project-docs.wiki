@@ -1,5 +1,11 @@
-Begin work on citation linking. Here are some code bases to start with:
+1. Begin work on citation linking. Here are some code bases to start with:
 
-* https://opencitations.net/
+Libraries that extract references
 * https://github.com/inspirehep/refextract
 * https://github.com/inukshuk/anystyle
+
+Database of citation networks. Investigate if we can import this to xDD.
+* https://opencitations.net/
+
+
+2. Update website with all our supported functionality (unify everything as an xDD API)
