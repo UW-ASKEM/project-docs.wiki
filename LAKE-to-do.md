@@ -9,3 +9,5 @@ Database of citation networks. Investigate if we can import this to xDD.
 
 
 2. Update website with all our supported functionality (unify everything as an xDD API)
+
+3. Ingest local report documents into xDD (mentioned in Mitre starter kit)
