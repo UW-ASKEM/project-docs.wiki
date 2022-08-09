@@ -10,4 +10,4 @@ Database of citation networks. Investigate if we can import this to xDD.
 
 2. Update website with all our supported functionality (unify everything as an xDD API)
 
-3. Ingest local report documents into xDD COVID-19 set (mentioned in Mitre starter kit, data section)
+3. Ingest local report documents into xDD COVID-19 set (mentioned in Mitre starter kit, data section: https://wiki.codev.mitre.org/display/ASKEM/Data)
