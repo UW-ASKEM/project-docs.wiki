@@ -1,3 +1,5 @@
+# TODO Iteams
+
 1. Construct a high-graded COVID-19 corpus that is more focal than our original xdd-covid-19 set
 
 2. Begin work on citation linking. Here are some code bases to start with:
@@ -28,3 +30,9 @@ Database of citation networks. Investigate if we can import this to xDD.
 10. Run document from Clay over COSMOS.
 
 11. Iterative fetching of documents, including COSMOS into the pipeline.
+
+# Ideas / thoughts
+
+- What level of search do we need for a dataset.  Can we ask for a dataset that includes information for Dane County, Wisconsin?
+
+- Small python library that downloads an xDD table as a Pandas dataframe into the local python session.  Copy/paste code snippets from xDD set visualizer.
