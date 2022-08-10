@@ -1,4 +1,4 @@
-# TODO Iteams
+# TODO Items
 
 1. Construct a high-graded COVID-19 corpus that is more focal than our original xdd-covid-19 set
 
@@ -30,6 +30,8 @@ Database of citation networks. Investigate if we can import this to xDD.
 10. Run document from Clay over COSMOS.
 
 11. Iterative fetching of documents, including COSMOS into the pipeline.
+
+12. ASKE-ID - Extend based on needs of other TA1 teams (or other TAs)
 
 # Ideas / thoughts
 
