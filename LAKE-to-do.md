@@ -14,4 +14,17 @@ Database of citation networks. Investigate if we can import this to xDD.
 4. Ingest local report documents into xDD COVID-19 set (mentioned in Mitre starter kit, data section: https://wiki.codev.mitre.org/display/ASKEM/Data)
 
 5. Write extractor for datasets (links to files, GitHub repos, supplemental docs, etc.); identify and tabulate frequency of occurrence in corpus. Reproduce/use https://wiki.codev.mitre.org/display/ASKEM/Data
+   - It seems that most of the CDC datasets utilize [Socrata](https://dev.socrata.com/).  If we can ingest one, we can ingest most of the datasets.
+   - Reproducing the dataset and reproducing the table are two important but perhaps independent tasks.
 
+6. Simple authorization model for pushing documents into a xDD set.
+
+7. Setup / participate in a working group to define an "ASKEM dataset" so we can ingest datasets from other groups.
+
+8. Swagger schema for xDD.  (Student task!)
+
+9. Read the CHIME model from AZ and generate examples of API calls to xDD for obtaining relevant metadata from the literature.
+
+10. Run document from Clay over COSMOS.
+
+11. Iterative fetching of documents, including COSMOS into the pipeline.
