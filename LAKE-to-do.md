@@ -33,6 +33,11 @@ Database of citation networks. Investigate if we can import this to xDD.
 
 12. ASKE-ID - Extend based on needs of other TA1 teams (or other TAs)
 
+13. Automation/generalization improvements:
+  13a. Processing of sets
+  13b. Ingestion of results
+  13c. Spin-up of endpoints
+
 # Ideas / thoughts
 
 - What level of search do we need for a dataset.  Can we ask for a dataset that includes information for Dane County, Wisconsin?
