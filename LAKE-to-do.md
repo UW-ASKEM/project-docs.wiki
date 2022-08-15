@@ -27,16 +27,16 @@ Database of citation networks. Investigate if we can import this to xDD.
 
 9. Read the CHIME model from AZ and generate examples of API calls to xDD for obtaining relevant metadata from the literature.
 
-10. Ingest GROMet metadata/data from Clay.
+9a. Ingest GROMet metadata/data from Clay.
 
-11. Iterative fetching of documents, including COSMOS into the pipeline.
+10. Iterative fetching of documents, including COSMOS into the pipeline.
 
-12. ASKE-ID - Extend based on needs of other TA1 teams (or other TAs)
+11. ASKE-ID - Extend based on needs of other TA1 teams (or other TAs)
 
-13. Automation/generalization improvements:
-  13a. Processing of sets
-  13b. Ingestion of results
-  13c. Spin-up of endpoints
+12. Automation/generalization improvements:
+  12a. Processing of sets
+  12b. Ingestion of results
+  12c. Spin-up of endpoints
 
 # Ideas / thoughts
 
