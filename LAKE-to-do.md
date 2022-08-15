@@ -27,7 +27,7 @@ Database of citation networks. Investigate if we can import this to xDD.
 
 9. Read the CHIME model from AZ and generate examples of API calls to xDD for obtaining relevant metadata from the literature.
 
-10. Run document from Clay over COSMOS.
+10. Ingest GROMet metadata/data from Clay.
 
 11. Iterative fetching of documents, including COSMOS into the pipeline.
 
